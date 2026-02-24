@@ -1,0 +1,76 @@
+/* navbar css */
+/* start here */
+  *{
+    margin: 0px;
+    padding: 0px;
+  }
+body {
+    margin: 0;
+    background: #fff4e1; /* base color */
+   /* / */
+}
+
+/* First circle */
+.bg-color1 {
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 150, 100, 0.4);
+    border-radius: 50%;
+    top: -150px;
+    right: -150px;
+    
+}
+
+/* Second circle */
+.bg-color2 {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: rgba(255, 200, 150, 0.4);
+    border-radius: 50%;
+    bottom: -200px;
+    left: -200px;
+    
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 30px;
+    padding-top: 20px;
+    
+    background-color: antiquewhite;
+}
+ul > li {
+    display: inline-block;
+    margin:  0px;
+    font-size: 18px;
+    cursor: pointer;
+    gap: 0px;
+    position: relative;
+    font-size: 13px;
+}
+ul >li >a {
+    text-decoration: none;
+    color: black;
+    padding: 4px 13px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+ul >li >a:hover {
+    color: #ffffff;
+    transition: 0.3s;
+    background-color: #2d5d6a;
+    /* width: 90px; */
+    border-radius: 50px;
+    width: auto;
+    /* padding: 3px 15px; */
+}
+.onpage {
+    color: #ffffff;
+    background-color: #be4d2a;
+}
+
+/* Ends here */
+
