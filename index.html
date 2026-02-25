@@ -6,43 +6,141 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        main{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 50px;
+        }
+       .main-text{
+        position: relative;
+        /* top: 50%; */
+        /* left: 50%; */
+        /* transform: translate(-50%, -50%); */
+        text-align: left;
+        /* width: 500px; */
+        margin: 0px;
+        margin-top: 0px;
+        bottom: 0px;
+        margin-left: 10px;
+       }
+       .card1{
+        background-color: #fff;
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        position: relative;
+        left: 0px;
+        bottom: 10px;
+        margin: 10px;
+       }
+       .main-card{
+        width: 95%;
+       }
+       @media (max-width: 900px) {
         main {
-            /* display: flex; */
-            /* justify-content: center; */
-            /* align-items: center; */
-            /* height: 400px; */
-            position: relative;
-
-
+            flex-direction: column;
+            align-items: center;
         }
-        .main-buttons{
-            margin-top: 100px;
-            gap: 0px;
-            margin-right: 0px;
+        .main-text {
+            width: 100%;
+            bottom: 50px;
+            margin: 20px 0;
         }
-            .main-buttons button{
-                width: 150px;
-                height: 50px;
-                border-radius: 30px;
-                /* border: none; */
-                /* background-color: #333; */
-                /* color: #ffffff; */
-                font-size: 16px;
-                margin: 0 10px;
-                cursor: pointer;
-            }
-            .button-rr{
-                background-color: #33333300;
-                color: #000000;
-                border: 1px solid black;
-                /* margin-top: 300px; */
-            }
-            .button-ue{
-                /* background-color: #333; */
-                color: #ffffff;
-                border: none;
-            }
+        .card1 {
+            width: 100%;
+            bottom: 100px;
+            /* top: 50px; */
+            /* margin-bottom: 100px; */
+        }
+        .main-card {
+            width: 100%;
+            align-items: center;
+            /* right: 100px; */
+            /* bottom: 100px; */
+        }
+    }
+    .button{
+        border-radius: 50px;
+        padding: 10px 20px;
+        border: none;
+    }
+    .button-rr {
+         
+        background-color: #7d252500;
+        color: #000000;
+        border: 1px solid #000000;
+        margin-top: 10px;
+    }
+    .button-m {
+        background-color: #7d252500;
+        color: #000000;
+        border: 1px solid #000000;
+        margin-top: 10px;
+    }
+    .main-counting{
+        display: flex;
+        /* justify-content: space-between; */
+        /* align-items: center; */
+        margin-top: 20px;
+        /* width: 400px; */
+        margin: 14px;
+        /* display: inline-block; */
+        
+        /* right: 100px; */
+    }
+      .first{
+        margin: 10px;
+      }
+      .more {
+        /* position: relative; */
+        display: none;
+        /* cursor: pointer; */
+    }
+  
+    @media(max-width:1091px){
+        .more{
+            display: inline;
+        }
+        .feedback, .queries{
+            display: none;
+        }
+
+    }
+    @media (max-width:947px) {
+        .magazines {
+            display: none;
+        }
+    }
+    @media (max-width:861px) {
+        .awards {
+            display: none;
+        }
+    }
+    @media (max-width:775px) {
+        .upcoming {
+            display: none;
+        }
+    }
+    @media (max-width:685px) {
+        .artist {
+            display: none;
+        }
+    }
+    @media (max-width:619px) {
+        .theaterspeak {
+            display: none;
+        }
+    }
+    @media (max-width:490px) {
+        .auditorium {
+            display: none;
+        }
+    }
+
     </style>
+    <script src="jquery-4.0.0.min.js"></script>
     <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
     <!-- <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"> -->
@@ -59,16 +157,22 @@
         </div>
         <div class="navlinks">
             <ul>
-                <li><a href="index.html" class="onpage">Home</a></li>
-                <li><a href="shows.html">Shows</a></li>
-                <li><a href="auditorium.html">Auditorium</a></li>
-                <li><a href="theaterspeak.html">Theater speaks</a></li>
-                <li><a href="artist.html">Artist</a></li>
-                <li><a href="upcoming.html">Upcoming</a></li>
-                <li><a href="awards.html">Awards</a></li>
-                <li><a href="magazines.html">Magazines</a></li>
-                <li><a href="feedback.html">Feedback</a></li>
-                <li><a href="queries.html">Queries</a></li>
+                <li class="home"><a href="index.html" class="onpage">Home</a></li>
+                <li class="shows"><a href="shows.html">Shows</a></li>
+                <li class="auditorium"><a href="auditorium.html">Auditorium</a></li>
+                <li class="theaterspeak"><a href="theaterspeak.html">Theater speaks</a></li>
+                <li class="artist"><a href="artist.html">Artist</a></li>
+                <li class="upcoming"><a href="upcoming.html">Upcoming</a></li>
+                <li class="awards"><a href="awards.html">Awards</a></li>
+                <li class="magazines"><a href="magazines.html">Magazines</a></li>
+                <li class="feedback"><a href="feedback.html">Feedback</a></li>
+                <li class="queries"><a href="queries.html">Queries</a></li>
+                <li class="more"> More </li>
+                    <!-- <ul class="dropdown"> -->
+                        <!-- <li class="Queries">Querie</li> -->
+                        <!-- <li class="Queries">Querie</li> -->
+                    <!-- </ul> -->
+                    
             </ul>
         </div>
 
@@ -80,7 +184,7 @@
         <div id="carouselExampleFade" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="1.webp" class="d-block w-100" height="300px"
+                    <img src="Colorful Vintage Illustration Trendy History Theater Presentation.jpg" class="d-block w-100" height="300px"
                         style="object-fit: cover; border-radius: 70px" alt="...">
                 </div>
                 <div class="carousel-item">
@@ -104,51 +208,54 @@
             </button>
         </div>
     </div>
-    <div class="container">
-        <main>
-            <div class="row mt-3">
-                <div class="main-heading col-6">
-                <h1 class="h1-font" style="margin-top: 50px;">Discover theatre shows across Urdu, Hindi, and English stages.</h1>
-                <p></p>
-                </div>
-                <div class="col-6">
-                      <div class="card">
-      <div class="card-body" >
-        <p class="p-font">Tonight</p>
-       <h4 class="h4-font"> This is some text within a card body.</h4>
-       <p class="p-font">Urdu Drama · 7:30 PM · City Arts Hall</p>
-      </div>
-
-    </div>
-                </div>
+    <!-- main -->
+    <main>
+        <div class="main-text">
+        <div class="main-heading"><h1>Discover theatre shows across Urdu, Hindi, and English stages.</h1></div>
+        <p class="main-para">Explore a diverse range of theatrical performances in multiple languages, from traditional to contemporary productions.</p>
+            <div class="main-buttons">
+                <button class="onpage button-bu button">Browse Upcoming</button>
+                <button class="button-rr button">Read Reviews</button>
+                <button class=" button-m button">Magazines</button>
             </div>
-
-            <div class="row mt-3">
-                <div class="col-6 text-center main-buttons">
-                    <button class="onpage button-ue" style="margin-top: 50px;">Upcoming Events</button>
-                    <button class="button-rr">Read reviews</button>
-                    <button class="button-rr">Artist</button>
-                </div>
-                <div class="col-6">
-                      <div class="card">
-      <div class="card-body" >
-        <p class="p-font">Tonight</p>
-       <h4 class="h4-font"> This is some text within a card body.</h4>
-       <p class="p-font">Urdu Drama · 7:30 PM · City Arts Hall</p>
-      </div>
-
-    </div>
-                </div>
+            <div class="main-counting">
+                <span class="first"><h2>45+</h2><p>Shows this session</p></span>
+                <span class="first"><h2>18</h2><p>auditorium listed</p></span>
+                <span class="first"><h2>180+</h2><p>Artist Profiles</p></span>
             </div>
-        </main>
     </div>
-
+         <div class="main-card">
+            <div class="card1">
+                <p>Tonight</p>
+                <h3>Noor-e-Safar</h3>
+                <h6>Urdu Drama · 7:30 PM · City Arts Hall</h6>
+            </div>
+            <div class="card1">
+                <p>Tonight</p>
+                <h3>Noor-e-Safar</h3>
+                <h6>Urdu Drama · 7:30 PM · City Arts Hall</h6>
+            </div>
+         </div>
+    </main>
+       
 
 
 
 
     <script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
     <script src="script.js"></script>
+    <script>
+        $(document).ready(function() {
+
+
+            $('.more').click(function() {
+                $('.feedback, .queries, .magazines, .awards, .upcoming, .artist, .theaterspeak, .auditorium').slideToggle(1000);
+            });
+
+
+          
+        });
+    </script>
     <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> -->
 </body>
 
